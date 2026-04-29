@@ -1,0 +1,22 @@
+{
+  "name": "typescript-beginners-toolkit",
+  "version": "1.0.0",
+  "description": "A beginner-friendly guide to TypeScript with Node.js",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "beginners"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.0.0"
+  }
+}
